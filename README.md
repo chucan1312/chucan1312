@@ -2,7 +2,7 @@
 <h1 align="center">An Trinh</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=579BFA&center=true&vCenter=true&width=600&height=60&lines=AI+Engineering+%E2%80%A2+Full-Stack+Development;Computer+Science+%40+UBC;Currently+building+Cachelab" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=579BFA&center=true&vCenter=true&width=600&height=60&lines=AI+Engineering+%E2%80%A2+Full-Stack+Development;Computer+Science+%40+UBC;Programmer+Analyst+@+UBC" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 I'm a third-year Computer Science major at the **University of British Columbia**. I'm passionate about building AI-powered software and intelligent systems, with interests spanning **AI engineering** and **full-stack development**.
 
-I'm currently a **Co-op Programmer Analyst** at the Faculty of Medicine, Digital Solutions.
+I'm currently a **Co-op Programmer Analyst** at UBC's Faculty of Medicine, Digital Solutions.
 
 I'm working on **[Cachelab](https://github.com/hayzie-chu/cachelab)**, a semantic caching npm package that reduces your AI token usage, boosts agent performance, and collects operational metrics for understanding the trade-offs behind AI system decisions.
 
