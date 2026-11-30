@@ -32,33 +32,20 @@ I'm working on **[Cachelab](https://github.com/hayzie-chu/cachelab)**, a semanti
 
 I was a **cmd-f 2026 1st Place Winner!** Check out [Carades](https://github.com/Fradedaniela0305/Carades) and read about my first (but hopefully not last) hackathon winning experience [here](https://www.linkedin.com/posts/an-trinh-891462332_our-team-won-1st-place-winner-at-cmd-f-2026-ugcPost-7437254425783529472-GYF8/).
 
-Check out my portfolio [here](https://an-trinh-portfolio.vercel.app/)!
 
-## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## My Journey
 
-### [Cachelab](https://github.com/hayzie-chu/cachelab)
+- **University of British Columbia**  
+  Faculty of Medicine, Digital Solutions
+  - **Programmer Analyst Co-op**  
+    `Sep 2026 – Present` · Vancouver, Canada
+    
+    Working on enterprise software, full-stack development, and production systems that support medical education at UBC.
 
-![Status](https://img.shields.io/badge/Status-In_Development-579BFA?style=flat-square)
+- **Viettel Group**
+  - **AI Engineer Intern**  
+    `Summer 2026` · Hanoi, Vietnam
+    
+    Worked on LLM-powered applications, RAG pipelines, hybrid retrieval, and AI agent performance optimization.
 
-Semantic caching and operational metrics for AI applications.
-
-[View repository ↗](https://github.com/hayzie-chu/cachelab)
-
-</td>
-<td width="50%" valign="top">
-
-### [Carades](https://github.com/Fradedaniela0305/Carades)
-
-![Award](https://img.shields.io/badge/cmd--f_2026-1st_Place-C9A227?style=flat-square)
-
-A real-time multiplayer coding charades game built in 24 hours.
-
-[View repository ↗](https://github.com/Fradedaniela0305/Carades)
-
-</td>
-</tr>
-</table>
