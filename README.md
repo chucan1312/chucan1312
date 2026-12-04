@@ -23,7 +23,7 @@
 
 I'm a third-year Computer Science major at the **University of British Columbia**. I'm passionate about building AI-powered software and intelligent systems, with interests spanning **AI engineering** and **full-stack development**.
 
-I'm currently a **Co-op Programmer Analyst** at UBC's Faculty of Medicine, Digital Solutions.
+I'm currently a **Programmer Analyst Co-op** at UBC's Faculty of Medicine, Digital Solutions.
 
 I'm working on **[Cachelab](https://github.com/hayzie-chu/cachelab)**, a semantic caching npm package that reduces your AI token usage, boosts agent performance, and collects operational metrics for understanding the trade-offs behind AI system decisions.
 
