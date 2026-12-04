@@ -36,13 +36,13 @@ I was a **cmd-f 2026 1st Place Winner!** Check out [Carades](https://github.com/
 - **University of British Columbia**  
   Faculty of Medicine, Digital Solutions
   - **Programmer Analyst Co-op**  
-    `Sep 2026 – Present` · Vancouver, Canada
+    `Aug 2026 – Present` · Vancouver, Canada
     
     Working on enterprise software, full-stack development, and production systems that support medical education at UBC.
 
 - **Viettel Group**
   - **AI Engineer Intern**  
-    `Summer 2026` · Hanoi, Vietnam
+    `May 2026 - June 2026` · Hanoi, Vietnam
     
     Worked on LLM-powered applications, RAG pipelines, hybrid retrieval, and AI agent performance optimization.
 
